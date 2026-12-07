@@ -16,6 +16,11 @@ export type PortfolioItem = {
   href: string
 }
 
+export type FAQItem = {
+  question: string
+  answer: string
+}
+
 export const siteContent = {
   brand: {
     name: 'zarzmra',
@@ -31,6 +36,7 @@ export const siteContent = {
   navigation: [
     { label: 'Trabajos', href: '#projects' },
     { label: 'Qué incluye', href: '#process' },
+    { label: 'Preguntas', href: '#faq' },
     { label: 'Contacto', href: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com' },
   ] satisfies NavigationItem[],
   hero: {
@@ -85,5 +91,27 @@ export const siteContent = {
       { number: '03', title: 'Publicamos y la mantienes al día', description: 'Tu página queda lista para compartir. Después puedes pedir cambios cuando los necesites.' },
     ],
     note: 'El primer periodo es de 3 meses ($1,800 MXN). Desde el cuarto mes puedes cancelar cuando quieras.',
+  },
+  faq: {
+    sectionLabel: 'Preguntas frecuentes',
+    title: 'Lo importante antes de empezar.',
+    items: [
+      {
+        question: '¿Cuánto cuesta una página web?',
+        answer: '$600 MXN al mes. El primer periodo es de 3 meses ($1,800 MXN) y desde el cuarto mes puedes cancelar cuando quieras.',
+      },
+      {
+        question: '¿En cuánto tiempo está lista?',
+        answer: 'De 5 a 7 días hábiles desde que recibo tu primer pago y todo el material: logo, fotos, textos y la información de tus productos o servicios.',
+      },
+      {
+        question: '¿Usas plantillas?',
+        answer: 'No. Cada página se arma desde cero con tu marca, tus fotos y lo que ofreces. La idea es que se sienta como tu negocio.',
+      },
+      {
+        question: '¿Trabajas sólo en Ciudad de México?',
+        answer: 'Trabajo desde Ciudad de México y también atiendo proyectos en remoto. Todo el proceso puede ser por WhatsApp, correo o videollamada.',
+      },
+    ] satisfies FAQItem[],
   },
 } as const

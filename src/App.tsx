@@ -195,6 +195,30 @@ function Process() {
   )
 }
 
+function FAQ() {
+  return (
+    <section id="faq" className="deferred-section bg-white pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div className="mb-12 lg:mb-20">
+          <SectionLabel number="4">{siteContent.faq.sectionLabel}</SectionLabel>
+          <h2 className="mt-6 max-w-[760px] text-[clamp(2rem,5vw,4.2rem)] font-medium leading-[1.05] tracking-[-0.05em] text-gray-900">{siteContent.faq.title}</h2>
+        </div>
+        <div className="max-w-[920px] border-t border-gray-200">
+          {siteContent.faq.items.map((item) => (
+            <details key={item.question} className="group border-b border-gray-200">
+              <summary className="faq-summary flex cursor-pointer list-none items-center justify-between gap-6 py-6 text-[18px] font-medium tracking-[-0.025em] text-gray-900 transition-colors duration-300 hover:text-gray-500 sm:py-7 sm:text-[21px]">
+                {item.question}
+                <span className="faq-plus flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-gray-900 text-white transition-transform duration-300" aria-hidden="true"><span className="text-[22px] font-light leading-none">+</span></span>
+              </summary>
+              <p className="max-w-[700px] pb-7 pr-12 text-[15px] leading-[1.65] text-gray-600 sm:pb-8">{item.answer}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export default function App() {
   return (
     <main className="overflow-x-hidden bg-white">
@@ -202,6 +226,7 @@ export default function App() {
       <Services />
       <Portfolio />
       <Process />
+      <FAQ />
     </main>
   )
 }

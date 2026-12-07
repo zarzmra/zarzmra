@@ -51,6 +51,14 @@ a {
   contain-intrinsic-size: 720px;
 }
 
+.faq-summary::-webkit-details-marker {
+  display: none;
+}
+
+details[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
 @keyframes hero-reveal {
   from { opacity: 0; transform: translateY(18px); }
   to { opacity: 1; transform: translateY(0); }
