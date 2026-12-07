@@ -5,14 +5,14 @@ import { BrandMark } from './components/BrandMark'
 import { ShaderBackdrop } from './components/ShaderBackdrop'
 import { siteContent, type CaseStudy } from './data/siteContent'
 
-function LondonTime() {
+function MexicoCityTime() {
   const [time, setTime] = useState('00:00')
 
   useEffect(() => {
     const updateTime = () => {
       setTime(
         new Intl.DateTimeFormat('en-GB', {
-          timeZone: 'Europe/London',
+          timeZone: 'America/Mexico_City',
           hour: '2-digit',
           minute: '2-digit',
           hour12: false,
@@ -25,7 +25,7 @@ function LondonTime() {
     return () => window.clearInterval(interval)
   }, [])
 
-  return <span>{time} en Londres</span>
+  return <span>{time} en Ciudad de México</span>
 }
 
 function PartnerMark() {
@@ -53,7 +53,7 @@ function Nav({ onMenuOpen }: { onMenuOpen: () => void }) {
 
         <div className="hidden items-center gap-5 lg:flex">
           <span className="text-[13px] text-gray-600">{siteContent.hero.availability}</span>
-          <span className="flex items-center gap-1.5 text-[13px] text-gray-600"><Clock size={14} strokeWidth={1.7} /><LondonTime /></span>
+          <span className="flex items-center gap-1.5 text-[13px] text-gray-600"><Clock size={14} strokeWidth={1.7} /><MexicoCityTime /></span>
           <ActionButton href={siteContent.links.strategyCall} variant="dark">{siteContent.hero.strategyAction}</ActionButton>
         </div>
 
@@ -72,7 +72,7 @@ function MobileMenu({ isOpen, onClose }: { isOpen: boolean; onClose: () => void 
       <button className="absolute inset-0 h-full w-full bg-black/60" onClick={onClose} aria-label="Cerrar menú" />
       <div className={`absolute inset-x-3 bottom-3 rounded-2xl bg-white p-5 transition-transform duration-500 ease-[cubic-bezier(0.32,0.72,0,1)] sm:p-7 ${isOpen ? 'translate-y-0' : 'translate-y-[calc(100%+1rem)]'}`} role="dialog" aria-modal="true" aria-label="Menú móvil">
         <div className="mb-10 flex items-center justify-between">
-          <span className="flex items-center gap-2 text-[13px] font-medium text-gray-600"><Clock size={14} strokeWidth={1.7} /><LondonTime /></span>
+          <span className="flex items-center gap-2 text-[13px] font-medium text-gray-600"><Clock size={14} strokeWidth={1.7} /><MexicoCityTime /></span>
           <button className="flex h-9 w-9 items-center justify-center rounded-full bg-gray-900 text-white transition-colors hover:bg-gray-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900" onClick={onClose} aria-label="Cerrar menú">
             <X size={16} strokeWidth={1.9} />
           </button>
