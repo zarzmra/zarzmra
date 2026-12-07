@@ -15,6 +15,13 @@ export type CaseStudy = {
   alt: string
 }
 
+export type PortfolioItem = {
+  name: string
+  descriptor: string
+  detail: string
+  href: string
+}
+
 export const siteContent = {
   brand: {
     name: 'zarzmra',
@@ -60,6 +67,25 @@ export const siteContent = {
       src: 'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260516_090133_c157d30b-a99a-4477-bec1-a446149ec3f2.png&w=1280&q=85',
       alt: 'Dirección de arte digital para una marca contemporánea',
     },
+  },
+  portfolio: {
+    sectionLabel: 'Clientes seleccionados',
+    title: 'Portafolio de clientes',
+    intro: 'Una selección de proyectos donde estrategia, diseño y tecnología se encuentran para mover una marca hacia adelante.',
+    items: [
+      {
+        name: 'Narrativ',
+        descriptor: 'Experiencias 3D interactivas',
+        detail: 'Dirección digital y showcase inmersivo',
+        href: '#projects',
+      },
+      {
+        name: 'Luminar',
+        descriptor: 'Experiencia de marca',
+        detail: 'Plataforma enfocada en conversión',
+        href: '#projects',
+      },
+    ] satisfies PortfolioItem[],
   },
   projects: {
     sectionLabel: 'Trabajo destacado de clientes',

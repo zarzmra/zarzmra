@@ -162,6 +162,32 @@ function About() {
   )
 }
 
+function ClientPortfolio() {
+  return (
+    <section id="clients" className="bg-[#EFEFEF] pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div className="mb-12 flex flex-col gap-8 lg:mb-20 lg:flex-row lg:items-end lg:justify-between lg:gap-12">
+          <div>
+            <SectionLabel number="2">{siteContent.portfolio.sectionLabel}</SectionLabel>
+            <h2 className="mt-6 max-w-[760px] text-[clamp(1.75rem,5vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.04em] text-gray-900">{siteContent.portfolio.title}</h2>
+          </div>
+          <p className="max-w-[360px] text-[15px] font-medium leading-[1.6] text-gray-700 lg:pb-1">{siteContent.portfolio.intro}</p>
+        </div>
+
+        <div className="border-t border-gray-300">
+          {siteContent.portfolio.items.map((client) => (
+            <a key={client.name} className="group grid grid-cols-1 gap-5 border-b border-gray-300 py-7 transition-colors duration-300 hover:bg-white sm:grid-cols-[1.1fr_1fr_auto] sm:items-center sm:gap-8 sm:px-4 lg:py-8" href={client.href}>
+              <span className="text-[clamp(1.75rem,4vw,3rem)] font-medium leading-none tracking-[-0.04em] text-gray-900">{client.name}</span>
+              <span className="text-[14px] font-medium text-gray-700">{client.descriptor}<br /><span className="font-normal text-gray-500">{client.detail}</span></span>
+              <span className="flex h-10 w-10 items-center justify-center rounded-full bg-gray-900 text-white transition-transform duration-500 ease-[cubic-bezier(0.25,0.1,0.25,1)] group-hover:-rotate-45"><ArrowRight size={16} strokeWidth={1.8} /></span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function CaseStudyCard({ project }: { project: CaseStudy }) {
   const isDark = project.theme === 'dark'
 
@@ -187,7 +213,7 @@ function Projects() {
     <section id="projects" className="bg-[#F5F5F5] pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
       <div className="mx-auto max-w-[1440px]">
         <div className="px-5 sm:px-8 lg:px-12">
-          <SectionLabel number="2">{siteContent.projects.sectionLabel}</SectionLabel>
+          <SectionLabel number="3">{siteContent.projects.sectionLabel}</SectionLabel>
           <h2 className="mb-10 mt-6 text-[clamp(1.75rem,7vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.04em] text-gray-900 sm:mb-14 sm:text-[clamp(2.5rem,5vw,4.2rem)] lg:mb-16">{siteContent.projects.title}</h2>
         </div>
         <div className="grid grid-cols-1 gap-5 px-5 sm:gap-6 sm:px-8 md:grid-cols-2 lg:gap-7 lg:px-12">
@@ -203,6 +229,7 @@ export default function App() {
     <main className="overflow-x-hidden bg-white">
       <Hero />
       <About />
+      <ClientPortfolio />
       <Projects />
     </main>
   )
