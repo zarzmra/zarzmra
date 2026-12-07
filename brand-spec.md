@@ -1,6 +1,6 @@
 # zarzmra — Brand spec
 
-zarzmra es una agencia digital editorial y directa para marcas que quieren dominar su categoría online. La personalidad es precisa, experimental y segura.
+zarzmra vende páginas web claras y hechas a la medida para negocios de Ciudad de México y proyectos en remoto. La personalidad es directa, precisa y útil.
 
 ## Dirección visual
 

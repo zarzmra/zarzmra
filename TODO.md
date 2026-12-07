@@ -1,6 +1,6 @@
 # zarzmra — Entregables
 
-- [x] Landing responsive en español con hero de pantalla completa, shader de fondo, navegación pill y menú móvil bottom sheet.
+- [x] Landing responsive en español con hero de pantalla completa, ambiente visual sutil, navegación pill y menú móvil bottom sheet.
 - [x] Sección de presentación con badge numerado, copy editable, CTA y layouts responsive de imágenes.
 - [x] Sección adicional de portafolio de clientes con filas editables para clientes y servicios.
 - [x] Sección de casos de estudio con grid responsive, videos en loop, captions y controles hover.

@@ -3,22 +3,16 @@ export type NavigationItem = {
   href: string
 }
 
-export type CaseStudy = {
-  name: string
+export type Service = {
+  title: string
+  label: string
   description: string
-  actionLabel: string
-  actionHref: string
-  mediaType: 'video'
-  mediaSrc: string
-  aspectClass: string
-  theme: 'dark' | 'mid'
-  alt: string
 }
 
 export type PortfolioItem = {
   name: string
-  descriptor: string
-  detail: string
+  category: string
+  solution: string
   href: string
 }
 
@@ -27,92 +21,69 @@ export const siteContent = {
     name: 'zarzmra',
     shortName: 'zz',
     eyebrow: 'zarzmra',
-    partnerLabel: 'Socio certificado',
-    partnerTag: 'Destacado',
   },
   links: {
-    strategyCall: 'mailto:hello@zarzmra.studio?subject=Llamada%20estrat%C3%A9gica',
-    startProject: 'mailto:hello@zarzmra.studio?subject=Iniciar%20proyecto',
-    about: '#about',
+    startProject: 'mailto:zarzmra01@gmail.com?subject=Quiero%20una%20p%C3%A1gina%20web',
+    contact: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com',
     projects: '#projects',
-    journal: '#projects',
-    connect: 'mailto:hello@zarzmra.studio',
+    process: '#process',
   },
   navigation: [
-    { label: 'Proyectos', href: '#projects' },
-    { label: 'Estudio', href: '#about' },
-    { label: 'Diario', href: '#projects' },
-    { label: 'Contacto', href: 'mailto:hello@zarzmra.studio' },
+    { label: 'Trabajos', href: '#projects' },
+    { label: 'Qué incluye', href: '#process' },
+    { label: 'Contacto', href: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com' },
   ] satisfies NavigationItem[],
   hero: {
-    availability: 'Tomando proyectos para T1 2026',
-    strategyAction: 'Agendar una llamada estratégica',
+    availability: 'Páginas web desde $600 MXN al mes',
     headline: {
-      desktop: ['Creamos experiencias digitales', 'para marcas listas para dominar', 'su categoría online.'],
-      mobile: 'Creamos experiencias digitales para marcas listas para dominar su categoría online.',
+      desktop: ['Páginas web para', 'negocios que quieren', 'verse bien y vender.'],
+      mobile: 'Páginas web para negocios que quieren verse bien y vender.',
     },
-    primaryAction: 'Iniciar proyecto',
-    secondaryAction: 'Sobre el estudio',
+    description: 'Tu marca, tus servicios y tus pedidos en una página clara. Hecha a la medida, sin plantillas y lista para compartir por WhatsApp.',
+    primaryAction: 'Quiero mi página',
+    secondaryAction: 'Ver trabajos',
   },
-  about: {
-    sectionLabel: 'Conoce zarzmra',
-    title: ['Creativos guiados por estrategia,', 'resultados en digital y más allá.'],
-    paragraph: 'A través de investigación, pensamiento creativo e iteración ayudamos a marcas en crecimiento a alcanzar todo su potencial digital.',
-    desktopParagraph: ['A través de investigación, pensamiento creativo', 'e iteración ayudamos a marcas en crecimiento', 'a alcanzar todo su potencial digital.'],
-    smallImage: {
-      src: 'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260516_090123_74be96d4-9c1b-40cf-932a-96f4f4babed3.png&w=1280&q=85',
-      alt: 'Composición editorial abstracta en tonos cálidos',
-    },
-    largeImage: {
-      src: 'https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20260516_090133_c157d30b-a99a-4477-bec1-a446149ec3f2.png&w=1280&q=85',
-      alt: 'Dirección de arte digital para una marca contemporánea',
-    },
-  },
-  portfolio: {
-    sectionLabel: 'Clientes seleccionados',
-    title: 'Portafolio de clientes',
-    intro: 'Una selección de proyectos donde estrategia, diseño y tecnología se encuentran para mover una marca hacia adelante.',
+  services: {
+    sectionLabel: 'Qué puedes tener',
+    title: 'Lo necesario para que tu negocio se vea y funcione bien online.',
     items: [
       {
-        name: 'Narrativ',
-        descriptor: 'Experiencias 3D interactivas',
-        detail: 'Dirección digital y showcase inmersivo',
-        href: '#projects',
+        title: 'Página web',
+        label: 'Desde $600 MXN al mes',
+        description: 'Tu marca, tus servicios, ubicación y formas de contacto en una página clara y rápida.',
       },
       {
-        name: 'Luminar',
-        descriptor: 'Experiencia de marca',
-        detail: 'Plataforma enfocada en conversión',
-        href: '#projects',
+        title: 'Menú + pedidos',
+        label: 'Incluido en tu web',
+        description: 'Una carta que puedes actualizar y pedidos que llegan ordenados a tu WhatsApp.',
       },
+      {
+        title: 'Reservas',
+        label: 'A la medida',
+        description: 'Citas y pedidos con fecha, servicio y datos claros para que no se pierdan en el chat.',
+      },
+    ] satisfies Service[],
+  },
+  portfolio: {
+    sectionLabel: 'Clientes',
+    title: 'Páginas hechas para negocios reales.',
+    intro: 'Una muestra de sitios y soluciones creadas para negocios de Ciudad de México y proyectos en remoto.',
+    items: [
+      { name: 'q.café', category: 'Cafetería', solution: 'Menú + pedidos', href: 'https://qcafe.zarzmra.com' },
+      { name: 'Navaja & Grano', category: 'Barbería', solution: 'Reservas', href: 'https://navajaygrano.zarzmra.com' },
+      { name: 'Dental Nápoles', category: 'Clínica', solution: 'Citas', href: 'https://dentalnapoles.zarzmra.com' },
+      { name: 'Mesa Norte', category: 'Restaurante', solution: 'Carta + reservas', href: 'https://mesanorte.zarzmra.com' },
+      { name: 'Pulso', category: 'Gimnasio', solution: 'Membresías', href: 'https://pulso.zarzmra.com' },
     ] satisfies PortfolioItem[],
   },
-  projects: {
-    sectionLabel: 'Trabajo destacado de clientes',
-    title: 'Nuestros proyectos',
-    cases: [
-      {
-        name: 'Narrativ',
-        description: 'Ganador de Site of the Month 2025 — una muestra 3D interactiva que impulsó una interacción récord',
-        actionLabel: 'Conocer más',
-        actionHref: '#connect',
-        mediaType: 'video',
-        mediaSrc: 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260516_122702_390f5305-8719-41d5-ae80-d23ab3796c28.mp4',
-        aspectClass: 'aspect-[329/246]',
-        theme: 'dark',
-        alt: 'Video del caso de estudio Narrativ',
-      },
-      {
-        name: 'Luminar',
-        description: 'Transformación de una plataforma anticuada en una experiencia de marca enfocada en conversión',
-        actionLabel: 'Ver caso',
-        actionHref: '#connect',
-        mediaType: 'video',
-        mediaSrc: 'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260516_123323_f909c2b8-ff6c-4edf-882b-8ebcdbe389b5.mp4',
-        aspectClass: 'aspect-square',
-        theme: 'mid',
-        alt: 'Video del caso de estudio Luminar',
-      },
-    ] satisfies CaseStudy[],
+  process: {
+    sectionLabel: 'Así funciona',
+    title: 'Una página lista en 5 a 7 días hábiles.',
+    steps: [
+      { number: '01', title: 'Me cuentas qué necesitas', description: 'Me mandas tu logo, fotos, textos y la información de tus productos o servicios.' },
+      { number: '02', title: 'Te enseño una vista previa', description: 'Armo la primera versión y la ajustamos contigo antes de publicar.' },
+      { number: '03', title: 'Publicamos y la mantienes al día', description: 'Tu página queda lista para compartir. Después puedes pedir cambios cuando los necesites.' },
+    ],
+    note: 'El primer periodo es de 3 meses ($1,800 MXN). Desde el cuarto mes puedes cancelar cuando quieras.',
   },
 } as const

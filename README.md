@@ -1,6 +1,6 @@
 # zarzmra
 
-Landing page responsive en español para zarzmra, construida con React, Vite, Tailwind CSS, `lucide-react` y `shaders`.
+Landing page responsive en español para zarzmra, enfocada en vender páginas web para negocios. Está construida con React, Vite, Tailwind CSS y `lucide-react`.
 
 ## Edición rápida
 

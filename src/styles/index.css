@@ -35,16 +35,11 @@ a {
   text-wrap: pretty;
 }
 
-.shader-fallback {
+.hero-ambient {
   background:
-    radial-gradient(circle at 78% 27%, rgba(242, 101, 34, 0.13), transparent 23%),
-    radial-gradient(circle at 21% 71%, rgba(255, 255, 255, 0.95), transparent 32%),
-    linear-gradient(115deg, #f4f4f4 0%, #eaeaea 46%, #f2f2f2 100%);
-}
-
-.shader-wash {
-  background: linear-gradient(180deg, rgba(255,255,255,0.16) 0%, rgba(255,255,255,0) 56%, rgba(242,101,34,0.04) 100%);
-  mix-blend-mode: soft-light;
+    radial-gradient(circle at 78% 26%, rgba(242, 101, 34, 0.15), transparent 20%),
+    radial-gradient(circle at 22% 72%, rgba(255, 255, 255, 0.9), transparent 30%),
+    linear-gradient(115deg, #f4f4f4 0%, #eaeaea 48%, #f1f1f1 100%);
 }
 
 .hero-reveal {
