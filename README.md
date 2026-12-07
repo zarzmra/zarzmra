@@ -2,6 +2,16 @@
 
 Landing page responsive en español para vender páginas web a negocios locales y proyectos remotos. La marca se escribe siempre como `zarzmra` y el identificador visual es `zz`.
 
+Repositorio oficial: [github.com/zarzmra/zarzmra](https://github.com/zarzmra/zarzmra) · actualmente configurado como privado.
+
+Para trabajar desde otra computadora:
+
+```bash
+git clone https://github.com/zarzmra/zarzmra.git
+cd zarzmra
+npm install
+```
+
 El proyecto está construido con React, Vite, TypeScript, Tailwind CSS y `lucide-react`. No tiene backend, base de datos ni formulario propio: las conversiones se realizan por correo y WhatsApp.
 
 ## Inicio rápido
