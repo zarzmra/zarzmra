@@ -30,6 +30,7 @@ export const siteContent = {
   links: {
     startProject: 'mailto:zarzmra01@gmail.com?subject=Quiero%20una%20p%C3%A1gina%20web',
     contact: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com',
+    customProject: 'mailto:zarzmra01@gmail.com?subject=Quiero%20cotizar%20una%20soluci%C3%B3n%20a%20medida',
     projects: '#projects',
     process: '#process',
   },
@@ -70,8 +71,8 @@ export const siteContent = {
       },
       {
         title: 'Apps y sistemas',
-        label: 'Cotización aparte',
-        description: 'Ecosistemas, aplicaciones, automatizaciones e integraciones para necesidades más específicas.',
+        label: 'Proyecto a medida · Cotización aparte',
+        description: 'Cuando una página no es suficiente: apps, paneles y automatizaciones para operar mejor.',
       },
     ] satisfies Service[],
   },

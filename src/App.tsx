@@ -119,13 +119,16 @@ function SectionLabel({ number, children }: { number: string; children: string }
 }
 
 function Services() {
+  const primaryServices = siteContent.services.items.slice(0, 3)
+  const customService = siteContent.services.items[3]
+
   return (
     <section id="process" className="deferred-section bg-white pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-32">
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <SectionLabel number="1">{siteContent.services.sectionLabel}</SectionLabel>
         <h2 className="mb-12 mt-6 max-w-[900px] text-[clamp(1.9rem,5vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.045em] text-gray-900 sm:mb-16 lg:mb-24">{siteContent.services.title}</h2>
-        <div className="grid grid-cols-1 border-t border-gray-200 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gray-200">
-          {siteContent.services.items.map((service, index) => (
+        <div className="grid grid-cols-1 border-t border-gray-200 sm:grid-cols-2 lg:grid-cols-3 lg:divide-x lg:divide-gray-200">
+          {primaryServices.map((service, index) => (
             <article key={service.title} className="border-b border-gray-200 py-7 sm:px-6 lg:border-b-0 lg:px-7 lg:first:pl-0 lg:last:pr-0 lg:py-3">
               <span className="text-[12px] font-medium text-gray-500">0{index + 1}</span>
               <h3 className="mt-10 text-[24px] font-medium tracking-[-0.035em] text-gray-900">{service.title}</h3>
@@ -134,6 +137,15 @@ function Services() {
             </article>
           ))}
         </div>
+        <a href={siteContent.links.customProject} className="group mt-8 flex flex-col gap-6 border border-gray-200 bg-[#F5F5F5] p-6 transition-colors duration-300 hover:border-gray-900 sm:flex-row sm:items-end sm:justify-between sm:p-8 lg:mt-10">
+          <div className="max-w-[650px]">
+            <span className="text-[12px] font-medium text-gray-500">04 · Si necesitas algo más</span>
+            <h3 className="mt-5 text-[24px] font-medium tracking-[-0.035em] text-gray-900">{customService.title}</h3>
+            <p className="mt-3 text-[13px] font-medium text-[#F26522]">{customService.label}</p>
+            <p className="mt-5 text-[15px] leading-[1.6] text-gray-600">{customService.description}</p>
+          </div>
+          <span className="inline-flex shrink-0 items-center gap-2 text-[14px] font-medium text-gray-900 transition-colors group-hover:text-[#F26522]">Cotizar solución <ArrowRight size={15} className="transition-transform duration-300 group-hover:translate-x-1" /></span>
+        </a>
       </div>
     </section>
   )
