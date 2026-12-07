@@ -15,3 +15,7 @@ Se eliminó el lenguaje de agencia que hablaba de crecer marcas, estrategia crea
 ## Nueva estructura
 
 La página queda organizada como hero de venta, servicios esenciales, portafolio de clientes y proceso de contratación. Los textos, precios, enlaces y clientes están centralizados en `src/data/siteContent.ts`.
+
+## Referencia de modelo
+
+También se revisó https://rayyan.pe/. Se tomó como referencia su modelo de páginas web para negocios, hosting incluido, pago dividido 50/50, soluciones a medida con cotización y llamadas a WhatsApp o redes sociales en lugar de una promesa de pasarela de pago integrada. Para zarzmra, el precio se expresa en pesos mexicanos: $1,800 MXN por el primer periodo de 3 meses, dividido en $900 MXN para iniciar y $900 MXN antes de publicar; después, $600 MXN al mes.

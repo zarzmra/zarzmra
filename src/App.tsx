@@ -124,9 +124,9 @@ function Services() {
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <SectionLabel number="1">{siteContent.services.sectionLabel}</SectionLabel>
         <h2 className="mb-12 mt-6 max-w-[900px] text-[clamp(1.9rem,5vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.045em] text-gray-900 sm:mb-16 lg:mb-24">{siteContent.services.title}</h2>
-        <div className="grid grid-cols-1 border-t border-gray-200 md:grid-cols-3 md:divide-x md:divide-gray-200">
+        <div className="grid grid-cols-1 border-t border-gray-200 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-gray-200">
           {siteContent.services.items.map((service, index) => (
-            <article key={service.title} className="border-b border-gray-200 py-7 md:border-b-0 md:px-7 md:first:pl-0 md:last:pr-0 lg:py-3">
+            <article key={service.title} className="border-b border-gray-200 py-7 sm:px-6 lg:border-b-0 lg:px-7 lg:first:pl-0 lg:last:pr-0 lg:py-3">
               <span className="text-[12px] font-medium text-gray-500">0{index + 1}</span>
               <h3 className="mt-10 text-[24px] font-medium tracking-[-0.035em] text-gray-900">{service.title}</h3>
               <p className="mt-3 text-[13px] font-medium text-[#F26522]">{service.label}</p>

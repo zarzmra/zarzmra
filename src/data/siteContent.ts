@@ -68,6 +68,11 @@ export const siteContent = {
         label: 'A la medida',
         description: 'Citas y pedidos con fecha, servicio y datos claros para que no se pierdan en el chat.',
       },
+      {
+        title: 'Apps y sistemas',
+        label: 'Cotización aparte',
+        description: 'Ecosistemas, aplicaciones, automatizaciones e integraciones para necesidades más específicas.',
+      },
     ] satisfies Service[],
   },
   portfolio: {
@@ -86,11 +91,11 @@ export const siteContent = {
     sectionLabel: 'Así funciona',
     title: 'Una página lista en 5 a 7 días hábiles.',
     steps: [
-      { number: '01', title: 'Me cuentas qué necesitas', description: 'Me mandas tu logo, fotos, textos y la información de tus productos o servicios.' },
+      { number: '01', title: 'Me cuentas qué necesitas', description: 'Me mandas tu logo, fotos, textos y la información de tus productos o servicios. El primer pago de $900 MXN da inicio al proyecto.' },
       { number: '02', title: 'Te enseño una vista previa', description: 'Armo la primera versión y la ajustamos contigo antes de publicar.' },
-      { number: '03', title: 'Publicamos y la mantienes al día', description: 'Tu página queda lista para compartir. Después puedes pedir cambios cuando los necesites.' },
+      { number: '03', title: 'Publicamos y la mantienes al día', description: 'Los $900 MXN restantes se liquidan antes de publicar. Después son $600 MXN al mes, con hosting y ediciones mínimas incluidas.' },
     ],
-    note: 'El primer periodo es de 3 meses ($1,800 MXN). Desde el cuarto mes puedes cancelar cuando quieras.',
+    note: 'El primer periodo es de 3 meses ($1,800 MXN) dividido en dos pagos de $900 MXN. Desde el cuarto mes puedes cancelar cuando quieras.',
   },
   faq: {
     sectionLabel: 'Preguntas frecuentes',
@@ -98,15 +103,27 @@ export const siteContent = {
     items: [
       {
         question: '¿Cuánto cuesta una página web?',
-        answer: '$600 MXN al mes. El primer periodo es de 3 meses ($1,800 MXN) y desde el cuarto mes puedes cancelar cuando quieras.',
+        answer: '$600 MXN al mes. El primer periodo es de 3 meses ($1,800 MXN), dividido en dos pagos de $900 MXN. Desde el cuarto mes puedes cancelar cuando quieras.',
+      },
+      {
+        question: '¿Cómo se paga el primer periodo?',
+        answer: 'Pagas $900 MXN para iniciar. Con eso preparo el proyecto y te muestro una vista previa para que pidas cambios antes de publicar. Los $900 MXN restantes se liquidan antes de publicar.',
       },
       {
         question: '¿En cuánto tiempo está lista?',
         answer: 'De 5 a 7 días hábiles desde que recibo tu primer pago y todo el material: logo, fotos, textos y la información de tus productos o servicios.',
       },
       {
+        question: '¿Tengo que comprar dominio o pagar hosting?',
+        answer: 'No para comenzar. Publico tu página en un subdominio e incluyo el hosting y las ediciones mínimas. Si después quieres un rediseño completo, se cotiza aparte.',
+      },
+      {
         question: '¿Usas plantillas?',
         answer: 'No. Cada página se arma desde cero con tu marca, tus fotos y lo que ofreces. La idea es que se sienta como tu negocio.',
+      },
+      {
+        question: '¿Integras pasarelas de pago?',
+        answer: 'No integro pasarelas de pago. La página puede llevar un botón con dirección a WhatsApp o a una red social. Una integración diferente se puede cotizar aparte.',
       },
       {
         question: '¿Trabajas sólo en Ciudad de México?',
