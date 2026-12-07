@@ -1,4 +1,4 @@
-# Axion Studio — Entregables
+# zarzmra — Entregables
 
 - [x] Landing responsive en español con hero de pantalla completa, shader de fondo, navegación pill y menú móvil bottom sheet.
 - [x] Sección de presentación con badge numerado, copy editable, CTA y layouts responsive de imágenes.

@@ -17,25 +17,25 @@ export type CaseStudy = {
 
 export const siteContent = {
   brand: {
-    name: 'Axion Studio',
-    shortName: 'AX',
-    eyebrow: 'Axion Studio',
+    name: 'zarzmra',
+    shortName: 'zz',
+    eyebrow: 'zarzmra',
     partnerLabel: 'Socio certificado',
     partnerTag: 'Destacado',
   },
   links: {
-    strategyCall: 'mailto:hello@axion.studio?subject=Strategy%20call',
-    startProject: 'mailto:hello@axion.studio?subject=Start%20a%20project',
+    strategyCall: 'mailto:hello@zarzmra.studio?subject=Llamada%20estrat%C3%A9gica',
+    startProject: 'mailto:hello@zarzmra.studio?subject=Iniciar%20proyecto',
     about: '#about',
     projects: '#projects',
     journal: '#projects',
-    connect: 'mailto:hello@axion.studio',
+    connect: 'mailto:hello@zarzmra.studio',
   },
   navigation: [
     { label: 'Proyectos', href: '#projects' },
     { label: 'Estudio', href: '#about' },
     { label: 'Diario', href: '#projects' },
-    { label: 'Contacto', href: 'mailto:hello@axion.studio' },
+    { label: 'Contacto', href: 'mailto:hello@zarzmra.studio' },
   ] satisfies NavigationItem[],
   hero: {
     availability: 'Tomando proyectos para T1 2026',
@@ -48,7 +48,7 @@ export const siteContent = {
     secondaryAction: 'Sobre el estudio',
   },
   about: {
-    sectionLabel: 'Conoce Axion',
+    sectionLabel: 'Conoce zarzmra',
     title: ['Creativos guiados por estrategia,', 'resultados en digital y más allá.'],
     paragraph: 'A través de investigación, pensamiento creativo e iteración ayudamos a marcas en crecimiento a alcanzar todo su potencial digital.',
     desktopParagraph: ['A través de investigación, pensamiento creativo', 'e iteración ayudamos a marcas en crecimiento', 'a alcanzar todo su potencial digital.'],

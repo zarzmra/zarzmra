@@ -1,6 +1,6 @@
-# Axion Studio
+# zarzmra
 
-Landing page responsive en español para Axion Studio, construida con React, Vite, Tailwind CSS, `lucide-react` y `shaders`.
+Landing page responsive en español para zarzmra, construida con React, Vite, Tailwind CSS, `lucide-react` y `shaders`.
 
 ## Edición rápida
 

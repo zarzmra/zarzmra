@@ -1,6 +1,6 @@
-# Axion Studio — Brand spec
+# zarzmra — Brand spec
 
-Axion Studio es una agencia digital editorial y directa para marcas que quieren dominar su categoría online. La personalidad es precisa, experimental y segura.
+zarzmra es una agencia digital editorial y directa para marcas que quieren dominar su categoría online. La personalidad es precisa, experimental y segura.
 
 ## Dirección visual
 
@@ -18,8 +18,8 @@ La interfaz usa una estética editorial minimalista con mucho espacio en blanco,
 
 ## Assets
 
-- Logo principal: [`public/axion-mark.svg`](public/axion-mark.svg)
+- Logo principal: [`public/zarzmra-mark.svg`](public/zarzmra-mark.svg)
 - Imágenes editoriales: URLs configurables en [`src/data/siteContent.ts`](src/data/siteContent.ts)
 - Videos de casos: URLs configurables en [`src/data/siteContent.ts`](src/data/siteContent.ts)
 
-El logotipo de la interfaz sigue el brief: círculo oscuro con las iniciales `AX` en blanco.
+El logotipo de la interfaz es un círculo oscuro con las iniciales `zz` en blanco.
