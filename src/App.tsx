@@ -120,7 +120,7 @@ function SectionLabel({ number, children }: { number: string; children: string }
 
 function Services() {
   return (
-    <section id="process" className="bg-white pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-32">
+    <section id="process" className="deferred-section bg-white pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-32">
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <SectionLabel number="1">{siteContent.services.sectionLabel}</SectionLabel>
         <h2 className="mb-12 mt-6 max-w-[900px] text-[clamp(1.9rem,5vw,4.2rem)] font-medium leading-[1.08] tracking-[-0.045em] text-gray-900 sm:mb-16 lg:mb-24">{siteContent.services.title}</h2>
@@ -141,7 +141,7 @@ function Services() {
 
 function Portfolio() {
   return (
-    <section id="projects" className="bg-[#F5F5F5] pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
+    <section id="projects" className="deferred-section bg-[#F5F5F5] pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <div className="mb-12 flex flex-col gap-7 lg:mb-20 lg:flex-row lg:items-end lg:justify-between">
           <div>
@@ -166,7 +166,7 @@ function Portfolio() {
 
 function Process() {
   return (
-    <section className="bg-gray-900 pb-16 pt-16 text-white sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
+    <section className="deferred-section bg-gray-900 pb-16 pt-16 text-white sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
       <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
         <div className="flex flex-col gap-7 lg:flex-row lg:items-end lg:justify-between">
           <div>
