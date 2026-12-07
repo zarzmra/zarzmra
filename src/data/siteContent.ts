@@ -31,6 +31,7 @@ export const siteContent = {
     startProject: 'mailto:zarzmra01@gmail.com?subject=Quiero%20una%20p%C3%A1gina%20web',
     contact: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com',
     customProject: 'mailto:zarzmra01@gmail.com?subject=Quiero%20cotizar%20una%20soluci%C3%B3n%20a%20medida',
+    whatsapp: 'https://wa.me/525654731620?text=Hola%2C%20quiero%20cotizar%20una%20p%C3%A1gina%20web%20para%20mi%20negocio.',
     projects: '#projects',
     process: '#process',
   },
@@ -38,7 +39,7 @@ export const siteContent = {
     { label: 'Trabajos', href: '#projects' },
     { label: 'Qué incluye', href: '#process' },
     { label: 'Preguntas', href: '#faq' },
-    { label: 'Contacto', href: 'mailto:zarzmra01@gmail.com?subject=Contacto%20desde%20zarzmra.com' },
+    { label: 'Contacto', href: '#contact' },
   ] satisfies NavigationItem[],
   hero: {
     availability: 'Páginas web desde $600 MXN al mes',
@@ -131,5 +132,13 @@ export const siteContent = {
         answer: 'Trabajo desde Ciudad de México y también atiendo proyectos en remoto. Todo el proceso puede ser por WhatsApp, correo o videollamada.',
       },
     ] satisfies FAQItem[],
+  },
+  contact: {
+    sectionLabel: 'Hablemos',
+    title: 'Cuéntame qué necesita tu negocio.',
+    description: 'Escríbeme con el tipo de negocio que tienes y qué quieres mostrar. Te respondo con los siguientes pasos y una cotización clara.',
+    details: 'Primer pago de $900 MXN · Vista previa antes de publicar · $600 MXN al mes después del primer periodo',
+    whatsappLabel: 'Escribir por WhatsApp',
+    emailLabel: 'Prefiero correo',
   },
 } as const

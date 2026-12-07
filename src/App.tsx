@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { ArrowRight, Clock, Menu, X } from 'lucide-react'
+import { ArrowRight, Clock, Mail, Menu, MessageCircle, X } from 'lucide-react'
 import { ActionButton } from './components/ActionButton'
 import { BrandMark } from './components/BrandMark'
 import { siteContent } from './data/siteContent'
@@ -231,6 +231,36 @@ function FAQ() {
   )
 }
 
+function Contact() {
+  return (
+    <section id="contact" className="deferred-section bg-[#F26522] pb-16 pt-16 sm:pb-20 sm:pt-20 lg:pb-28 lg:pt-28">
+      <div className="mx-auto max-w-[1440px] px-5 sm:px-8 lg:px-12">
+        <div className="flex flex-col gap-12 lg:flex-row lg:items-end lg:justify-between lg:gap-20">
+          <div className="max-w-[760px]">
+            <div className="flex items-center gap-3">
+              <span className="flex h-6 w-6 items-center justify-center rounded-full bg-gray-900 text-[11px] font-semibold text-white sm:h-7 sm:w-7 sm:text-[12px]">5</span>
+              <span className="rounded-full border border-gray-900/20 px-3 py-1 text-[12px] font-medium text-gray-900 sm:px-4 sm:py-1.5 sm:text-[13px]">{siteContent.contact.sectionLabel}</span>
+            </div>
+            <h2 className="mt-6 max-w-[760px] text-[clamp(2.2rem,5vw,4.5rem)] font-medium leading-[1.04] tracking-[-0.05em] text-gray-900">{siteContent.contact.title}</h2>
+            <p className="mt-7 max-w-[540px] text-[15px] leading-[1.6] text-gray-900/75">{siteContent.contact.description}</p>
+            <p className="mt-6 max-w-[620px] text-[13px] leading-[1.6] text-gray-900/60">{siteContent.contact.details}</p>
+          </div>
+          <div className="flex shrink-0 flex-col items-start gap-3 sm:flex-row sm:items-center">
+            <a className="inline-flex items-center gap-2 rounded-full bg-gray-900 px-5 py-3 text-[14px] font-medium text-white transition-colors hover:bg-gray-700 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900" href={siteContent.links.whatsapp} target="_blank" rel="noreferrer">
+              <MessageCircle size={16} strokeWidth={1.9} />
+              {siteContent.contact.whatsappLabel}
+            </a>
+            <a className="inline-flex items-center gap-2 rounded-full border border-gray-900/30 px-5 py-3 text-[14px] font-medium text-gray-900 transition-colors hover:bg-white/30 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gray-900" href={siteContent.links.contact}>
+              <Mail size={16} strokeWidth={1.9} />
+              {siteContent.contact.emailLabel}
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export default function App() {
   return (
     <main className="overflow-x-hidden bg-white">
@@ -239,6 +269,7 @@ export default function App() {
       <Portfolio />
       <Process />
       <FAQ />
+      <Contact />
     </main>
   )
 }
