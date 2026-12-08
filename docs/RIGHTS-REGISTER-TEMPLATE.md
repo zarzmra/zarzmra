@@ -28,3 +28,15 @@
 - No guardar contraseñas, tokens, datos bancarios ni datos personales innecesarios.
 - No modificar retrospectivamente autorías ni historiales Git para aparentar titularidad.
 - Antes de cualquier transferencia, licencia o registro, revisar cada activo y sus evidencias con asesoría jurídica.
+
+
+## Clasificación y confidencialidad
+| Campo | Registro |
+|---|---|
+| Clasificación | Interno / confidencial / público |
+| Información apta para publicación | |
+| Información restringida | |
+| Autorización de divulgación | No / Sí, indicar alcance y fecha |
+| Personas con acceso necesario | |
+
+No registrar en esta plantilla contraseñas, tokens, secretos comerciales detallados ni datos personales innecesarios. Mantener los detalles sensibles en un espacio privado con acceso limitado.
