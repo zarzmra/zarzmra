@@ -33,3 +33,11 @@ Hasta que se cumplan los 18 años del titular y se obtenga asesoría adecuada, n
 4. Nuevos productos, plantillas, documentación y materiales comerciales.
 
 Cada incorporación debe entrar mediante PR, conservar la identidad de producto, pasar validaciones y no desplegarse automáticamente por el solo hecho de añadir el crédito.
+
+
+## Confidencialidad de procesos e información interna
+La comunicación externa describirá resultados, capacidades, condiciones y soporte, sin exponer herramientas, plataformas, proveedores, métodos, arquitectura, configuraciones, flujos internos ni detalles de los procesos de investigación, planeación, diseño, construcción, validación o mantenimiento.
+
+Las solicitudes de información sobre esos aspectos se atenderán con una descripción general y sin revelar detalles internos. La divulgación excepcional requerirá autorización expresa y revisión previa de confidencialidad, seguridad, licencias y derechos de terceros.
+
+La documentación de trabajo, evidencias y registros de derechos se mantendrán en repositorios privados y con acceso limitado. No se incluirán credenciales, secretos, datos personales innecesarios ni información de clientes. Estos criterios son una política interna de comunicación y protección; no sustituyen acuerdos de confidencialidad ni crean por sí solos derechos exclusivos.
