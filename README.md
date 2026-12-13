@@ -15,4 +15,4 @@
 
 <p align="center"><sub>Full-Stack Developer &amp; Graphic Designer — Construyo productos web rápidos, identidades visuales<br>y herramientas digitales funcionales desde cero.</sub></p>
 
-<p align="center"><sub><a href="https://zarzmra.com">zarzmra.com</a> · X · LinkedIn</sub></p>
+<p align="center"><sub><a href="https://zarzmra.com">zarzmra.com</a> · <a href="https://x.com/zarzmr">X</a> · <a href="https://www.instagram.com/_zarzmr">Instagram</a> · <a href="https://www.linkedin.com/in/zarzmra">LinkedIn</a></sub></p>
