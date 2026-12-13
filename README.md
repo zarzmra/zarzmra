@@ -9,7 +9,7 @@ Design tokens first. API-first. Ship in prod, iterate fast.
 
 ## Proof — 30s Cartoon in Pure Code
 
-![z. kid - 30s cartoon](https://raw.githubusercontent.com/zarzmra/zarzmra-personaje/main/demo.svg)
+![z. kid - 30s cartoon](./demo.svg)
 
 Pure code. No video file. No audio.
 
