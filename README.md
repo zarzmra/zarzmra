@@ -7,10 +7,14 @@ Design tokens first. API-first. Ship in prod, iterate fast.
 
 `TS` `React` `Next.js` `Node` `Python` `Tailwind` `Figma`
 
-## Proof — 30s Cartoon in Pure Code
+## Proof — 30s Cartoon
 
-![z. kid - 30s cartoon](./demo.svg)
+<!-- Upload out/video.mp4 (rendered from remotion-video/) to this repo via
+     GitHub web editor: drag the .mp4 into the README editor, GitHub returns
+     a https://github.com/user-attachments/assets/... URL. Paste it below. -->
+<!-- VIDEO: paste user-attachments URL here -->
 
-Pure code. No video file. No audio.
+Source: [`remotion-video/`](./remotion-video) — Remotion + React + TypeScript.
+Silent. No dialogue. No voice.
 
 [zarzmra.com](https://zarzmra.com) · [X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr) · [Facebook](https://facebook.com/zm.twv)
