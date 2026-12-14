@@ -1,4 +1,10 @@
-# z. — solo builder
+<div align="center">
+  <a href="https://zarzmra.com">
+    <img src="./banner.svg" alt="zrzmr — Graphic design and software development" width="100%" />
+  </a>
+</div>
+
+# z. — graphic designer who builds software
 
 I design, build and ship full web products. Solo.
 
@@ -7,7 +13,7 @@ Design tokens first. API-first. Ship in prod, iterate fast.
 
 `TS` `React` `Next.js` `Node` `Python` `Tailwind` `Figma`
 
-## Proof — 30s Cartoon
+## Proof — 30s Cartoon in Pure Code
 
 <!-- Upload out/video.mp4 (rendered from remotion-video/) to this repo via
      GitHub web editor: drag the .mp4 into the README editor, GitHub returns
@@ -17,4 +23,4 @@ Design tokens first. API-first. Ship in prod, iterate fast.
 Source: [`remotion-video/`](./remotion-video) — Remotion + React + TypeScript.
 Silent. No dialogue. No voice.
 
-[zarzmra.com](https://zarzmra.com) · [X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr) · [Facebook](https://facebook.com/zm.twv)
+[X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr) · [Facebook](https://facebook.com/zm.twv)
