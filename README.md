@@ -1,10 +1,10 @@
-# z. — graphic designer who builds software
+# zarzmra
 
-I design, build and ship full products.
+Diseño y desarrollo de productos digitales.
 
-### How I work
-Design tokens first. API-first. Ship in prod, iterate fast.
+Trabajo en interfaces, sistemas y herramientas web de punta a punta.
 
-`TS` `React` `Next.js` `Node` `Python` `Tailwind` `Figma`
+---
 
-[X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr) · [Facebook](https://facebook.com/zm.twv)
+**Contacto**  
+[X](https://x.com/zarzmr) · [Sitio](https://herramix.app)
