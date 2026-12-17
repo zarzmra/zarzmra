@@ -1,10 +1,10 @@
 # zarzmra
 
-Diseño y desarrollo de productos digitales.
+Design and development of digital products.
 
-Trabajo en interfaces, sistemas y herramientas web de punta a punta.
+I work on interfaces, systems, and end-to-end web tools.
 
 ---
 
-**Contacto**  
-[X](https://x.com/zarzmr) · [Sitio](https://herramix.app)
+**Contact**  
+[X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr) · [Facebook](https://facebook.com/zm.twv)
