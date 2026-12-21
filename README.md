@@ -1,12 +1,8 @@
 # zarzmra
 
-Design and development of digital products.
-
-I work on interfaces, systems, and end-to-end web tools.
+Open source developer. Building CLI tools, web apps, and AI experiments. New projects regularly.
 
 ---
 
 **Contact**  
 [X](https://x.com/zarzmr) · [Instagram](https://instagram.com/_zarzmr)
-
-
