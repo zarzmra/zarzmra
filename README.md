@@ -1,6 +1,6 @@
 # zarzmra
 
-Open source developer. Building CLI tools, web apps, and AI experiments. New projects regularly.
+Grapic designer and open source developer. Building CLI tools, web apps, and experiments. New projects regularly
 
 ---
 
