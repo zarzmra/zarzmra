@@ -10,9 +10,9 @@ Graphics developer building design tools, developer CLIs and web apps.
 - [permission-surface](https://github.com/zarzmra/permission-surface)
 - [touched-tests](https://github.com/zarzmra/touched-tests)
 
-## Products
+## B2B
 
-- [Herramix](https://herramix.app) — curated directory of B2B software made in Mexico. [herramix.app/publicar](https://herramix.app/publicar)
+- [Herramix](https://herramix.app) — directory of B2B software. [herramix.app/publicar](https://herramix.app/publicar)
 
 ---
 
