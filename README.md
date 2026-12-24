@@ -12,9 +12,9 @@ Graphics developer building design tools, developer CLIs and web apps.
 
 ## 
 
-- [Herramix](https://herramix.app) — directory of software.
-- [Publish my software](https://herramix.app/publicar)
+- [Herramix](https://herramix.app) —
+- [Publish your software](https://herramix.app/publicar)
 
 ---
 
-[zarzmra.com](https://zarzmra.com)   ·   [X](https://x.com/zarzmr)   ·   [Instagram](https://instagram.com/_zarzmr)
+[zarzmra.com](https://github.com/zarzmra)   ·   [X](https://x.com/zarzmr)   ·   [Instagram](https://instagram.com/_zarzmr)
