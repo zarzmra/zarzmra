@@ -2,7 +2,7 @@
 
 Graphics developer building design tools, developer CLIs and web apps.
 
-## 🙉
+## 
 
 - [mcp-wiring](https://github.com/zarzmra/mcp-wiring)
 - [svg-sculpt](https://github.com/zarzmra/svg-sculpt)
