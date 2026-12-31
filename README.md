@@ -42,4 +42,4 @@ See each repo for `CONTRIBUTING.md`, `SECURITY.md` and issue templates.
 
 ---
 
-[zarzmra.com](https://zarzmra.com) · [X](https://x.com/zarzmr)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/_zarzmr/) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/zarzmr)
